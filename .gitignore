@@ -1,0 +1,29 @@
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# Java
+*.class
+*.jar
+*.war
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
