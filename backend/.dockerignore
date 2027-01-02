@@ -1,0 +1,8 @@
+.git
+.idea
+.vscode
+*.iml
+.mvn/wrapper/maven-wrapper.jar
+src/test/
+target/classes/
+target/test-classes/
